@@ -1,8 +1,9 @@
-# QLoRA Fine-Tuning for Cybersecurity Threat Analysis JSON Generation
+# Cybersecurity Threat Data Analysis & LLM Evaluation
+*QLoRA fine-tuning for structured cybersecurity threat analysis*
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RuchaPanhale/qlora-cybersecurity-threat-analysis/blob/main/qlora_cyber_threat_json_project.ipynb)
 
-Fine-tuning a small open-weight LLM (**Qwen2.5-1.5B-Instruct**) with **QLoRA** to turn cybersecurity event descriptions into structured, schema-valid threat-analysis JSON. The fine-tuned model is compared against zero-shot and few-shot prompting of the same base model on a separate blind evaluation set.
+Turning 2.54M raw network-flow records (UNSW-NB15) into a clean, class-balanced dataset, then fine-tuning a small open-weight LLM (**Qwen2.5-1.5B-Instruct**) with **QLoRA** to convert cybersecurity event descriptions into structured, schema-valid threat-analysis JSON. Error analysis with confusion matrices guided a targeted data fix, and the fine-tuned model is compared against zero-shot and few-shot prompting of the same base model on a separate blind evaluation set.
 
 ## Highlights (final blind evaluation, 30 examples)
 
